@@ -58,7 +58,16 @@ If the document is a tutorial, including a getting-started or quickstart page fo
 - One sentence stating the concrete outcome the learner will have at the end.
 - Prerequisites with exactly one install method. Other install methods belong in a how-to guide.
 - Numbered steps. Each step is one action, the exact command or code, and an expected-result block showing the output or visible change the learner should see. Every step has an expected-result block, including steps that only create or edit a file.
-- A closing line stating what the learner achieved, then one link to further how-to guides and one link to explanation.
+- A closing line stating what the learner achieved, then links to the how-to guides and explanation that already exist. When none exist, the tutorial ends at the closing line.
+
+If the document is a README, it is a landing page. It serves a reader deciding whether to use the project and how to start, and it routes every other need to a link. Diataxis does not define a README, so this shape is this skill's own extension. A README has these parts, in order:
+- The project name, then one or two sentences saying what the project does and who it is for.
+- One way to install or run the project.
+- A quick start, which is the shortest sequence of commands that reaches a visible result. Each command has an expected-result block.
+- Everyday usage. When the project has a separate reference, this part is a link to it. When it has none, this part is one compact table of commands or options.
+- Links to the how-to guides, reference, and explanation that already exist, each labeled with what the reader gets from it.
+
+A README section exists when the project already holds its content. Content means behavior the code has, or reasons that a maintainer, a design document, or a code comment states. A type with no such content has no section.
 
 ### Review or audit existing docs
 Factual errors block everything else. Type-mixing is the primary structural finding.
