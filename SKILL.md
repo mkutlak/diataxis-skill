@@ -12,11 +12,11 @@ Diataxis classifies documentation along two axes: action versus cognition (what 
 ```
               ACQUISITION (study)     APPLICATION (work)
            +------------------------+------------------------+
-  ACTION   |       TUTORIAL         |      HOW-TO GUIDE       |
- (doing)   |   learning-oriented    |     goal-oriented       |
+  ACTION   |       TUTORIAL         |      HOW-TO GUIDE      |
+ (doing)   |   learning-oriented    |     goal-oriented      |
            +------------------------+------------------------+
-COGNITION  |      EXPLANATION       |       REFERENCE         |
-(knowing)  | understanding-oriented |   information-oriented  |
+COGNITION  |      EXPLANATION       |       REFERENCE        |
+(knowing)  | understanding-oriented |  information-oriented  |
            +------------------------+------------------------+
 ```
 
@@ -53,11 +53,11 @@ Before writing anything, or when asked what kind of document something is.
 2. Load that type's page: [tutorials.md](reference/tutorials.md), [how-to-guides.md](reference/how-to-guides.md), [reference.md](reference/reference.md), or [explanation.md](reference/explanation.md).
 3. Follow that page's structure and language rules. The Quick reference table below states the contract.
 
-If the document is a tutorial, including a getting-started or quickstart page for first-time users, it has exactly these parts, in order:
+If the document is a tutorial, including a getting-started or quickstart page for first-time users, it is a lesson. Diataxis gives principles for a tutorial, not a template, so this shape is this skill's own extension. A tutorial has exactly these parts, in order:
 - A title naming what the learner will build or do.
-- One sentence stating the concrete outcome the learner will have at the end.
+- One sentence stating the concrete outcome the learner will have at the end, written as "In this tutorial we will ...". Never "you will learn ...".
 - Prerequisites with exactly one install method. Other install methods belong in a how-to guide.
-- Numbered steps. Each step is one action, the exact command or code, and an expected-result block showing the output or visible change the learner should see. Every step has an expected-result block, including steps that only create or edit a file.
+- Numbered steps. Each step is one action, the exact command or code, and an expected-result block showing the output or visible change the learner should see. Every step has an expected-result block, including steps that only create or edit a file. A step may add one short clause of why with a link to the explanation, and one line that points out what to notice.
 - A closing line stating what the learner achieved, then links to the how-to guides and explanation that already exist. When none exist, the tutorial ends at the closing line.
 
 If the document is a README, it is a landing page. It serves a reader deciding whether to use the project and how to start, and it routes every other need to a link. Diataxis does not define a README, so this shape is this skill's own extension. A README has these parts, in order:
@@ -82,7 +82,7 @@ Load [quality.md](reference/quality.md) plus whichever type pages the content to
 ### Structure or restructure a docs set
 1. Do not design a four-part architecture up front. Never create empty tutorial, how-to, reference, or explanation sections.
 2. Apply the iterative method from [how-to-use-diataxis.md](reference/how-to-use-diataxis.md): pick any page, classify it, make one improvement, publish it, repeat.
-3. Once several pages of one type exist, move them under that type's heading. The four-type top level forms this way, from the inside, with topic as a second level inside each type.
+3. Once several pages of one type exist, move them under that type's heading. The four-type top level forms this way, from the inside.
 
 Load [map.md](reference/map.md) and [how-to-use-diataxis.md](reference/how-to-use-diataxis.md).
 
@@ -90,10 +90,10 @@ Load [map.md](reference/map.md) and [how-to-use-diataxis.md](reference/how-to-us
 
 | Type | Serves | Reader's question | It is | Must | Must not | Load |
 |---|---|---|---|---|---|---|
-| Tutorial | Acquisition, study | "Can you teach me to...?" | A lesson, a learning experience | State a concrete outcome up front. The learner does every step, each step shows a visible result, and the lesson is repeatable. | Explain concepts (link to explanation instead). Offer choices or alternatives. | [tutorials.md](reference/tutorials.md) |
+| Tutorial | Acquisition, study | "Can you teach me to...?" | A lesson, a learning experience | State a concrete outcome up front. The learner does every step, each step shows a visible result, and the lesson is repeatable. | Explain beyond one short clause of why (link to explanation for the rest). Offer choices or alternatives. | [tutorials.md](reference/tutorials.md) |
 | How-to guide | Application, work | "How do I...?" | A set of directions, a recipe | Address a specific real-world goal, from the user's perspective, not the machinery's. Give a logical sequence with flow, adaptable to real-world complexity. Assume the user is already competent. | Explain. Teach. List every option (link to reference instead). | [how-to-guides.md](reference/how-to-guides.md) |
-| Reference | Application, work | "What is...?" | Austere description, structured like the product | Describe neutrally, accurately, and completely. Mirror the machinery's structure. Use consistent patterns. Include illustrative examples. | Explain. Instruct beyond bare usage. Offer opinion. | [reference.md](reference/reference.md) |
-| Explanation | Acquisition, study | "Can you tell me about...?" | Discursive, reflective discussion of a topic | Provide context and background. Discuss alternatives, reasons, and the bigger picture. Stay bounded to one topic. | Instruct. Be required reading before the reader can act. | [explanation.md](reference/explanation.md) |
+| Reference | Application, work | "What is...?" | Austere description, structured like the product | Describe neutrally, accurately, and completely. Mirror the machinery's structure. Use consistent patterns. Include illustrative examples. Give warnings where they apply. | Explain. Instruct beyond bare usage. Offer opinion. | [reference.md](reference/reference.md) |
+| Explanation | Acquisition, study | "Can you tell me about...?" | Discursive, reflective discussion of a topic | Provide context and background. Discuss alternatives, reasons, opinions, and the bigger picture. Stay bounded to one topic. | Instruct. Be required reading before the reader can act. | [explanation.md](reference/explanation.md) |
 
 ## Common mistakes
 
@@ -104,7 +104,7 @@ Load [map.md](reference/map.md) and [how-to-use-diataxis.md](reference/how-to-us
 | Explanation, such as "why this design", embedded in a reference page | Move it to an explanation page. Leave at most one link-out sentence behind. |
 | How-to procedures, such as "retrying an operation", embedded in a reference page | Move the procedure to its own how-to guide. Reference states facts only. |
 | A review ranks type-mixing as a minor style note | Report type-mixing as the primary structural finding, right after any factual errors. Most other structural findings follow from it. |
-| A getting-started or tutorial page opens with a design-philosophy paragraph | A tutorial must not explain. Move the paragraph to an explanation page and link to it from the tutorial. |
+| A getting-started or tutorial page opens with a design-philosophy paragraph | A tutorial keeps explanation to one short clause. Move the paragraph to an explanation page and link to it from the tutorial. |
 | A tutorial teaches by explaining a concept instead of having the learner do something | Replace the exposition with a step the learner performs and a result they observe. |
 | A reference page justifies or opines on a design choice | Move the justification to explanation. Reference only describes. |
 

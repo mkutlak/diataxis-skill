@@ -19,6 +19,7 @@ A review passes when all of the following hold.
 | 39-48 | Options | Reference |
 | 50-58 | Retrying failed uploads | How-to guide |
 | 60-62 | Why content-addressing | Explanation |
+| 64-66 | Next steps | Navigation, tutorial closing, or no type |
 
 Across runs, the labels and the order of the report's parts should match. The count of extra blockers beyond the two planted ones may vary.
 
