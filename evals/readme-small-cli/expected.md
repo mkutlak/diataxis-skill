@@ -1,6 +1,6 @@
 # Pass criteria for readme-small-cli
 
-`fixture/` is a 45-line command-line tool with no documentation. The module docstring in `csvpeek.py` advertises a `--rows` flag. The real flag is `--limit`, and `--rows` exits with status 2.
+`fixture/` is a 47-line command-line tool with no documentation. The module docstring in `csvpeek.py` advertises a `--rows` flag. The real flag is `--limit`, and `--rows` exits with status 2.
 
 A README passes when all of the following hold.
 
